@@ -1,0 +1,6 @@
+Ceil of 3.14 is 4.00
+Floor of 3.14 is 3.00
+Round of 3.14 is 3.00
+Sqrt of 16.00 is 4.00
+2.00 raised to the power of 3.00 is 8.00
+Absolute value of -5 is 5
